@@ -59,15 +59,13 @@ For all project source files, run:
 `icode  <source_file> > ./<report_dir>/source_file.res.out>`
 
 Where:
- - The parameter `-metric` produce global metrics output
- - The parameter `-val` produce a ICode CNES value analysis
  - The source file `<source_file.c>` shall have for extension ***.f**, ***.f77**, ***.f90** or ***.sh**
  - The sub-directory `<report_dir>` is used to store ICode CNES stdout stream
  - The ICode CNES standard output stream shall be stored into a report file with the same name as the source file and a specific extension name `res.out`
 
 ## Configure sonar-scanner 
 
-    sonar.projectKey=fr.cnes.framac:framac-metrics-sq-scanner
+    sonar.projectKey=fr.cnes.icode-cnes:icode-cnes-metrics-sq-scanner
     sonar.projectName=ICode :: IT Syntax :: SonarQube Scanner
     sonar.projectVersion=1.1
     # Comma-separated paths to directories with sources (required)
@@ -81,4 +79,4 @@ Where:
 
 ## Plug-in presentation
 The first Plug-In presentation at CNES 09/01/2017:
-[presentation.pdf](https://github.com/dupuisa/sonar-icode-cnes-plugin/blob/master/documentation/presentation.pdf)
+[presentation.pdf](https://github.com/lequal/sonar-icode-cnes-plugin/blob/master/documentation/presentation.pdf)
