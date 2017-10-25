@@ -20,5 +20,3 @@ SonarCloud allow you to add a Quality Gate status badge easily:
 3. Start the badge definition: '[![SonarQube](https://sonarcloud.io/api/badges/gate?key='
 4. Path the id parameter value: 'fr.cnes.sonarqube.plugins%3Asonar-icode-cnes-plugin')]
  4. Close the badge definition: ')]' and add the link to the SonarCloud  project
-
-> Written with [StackEdit](https://stackedit.io/).
